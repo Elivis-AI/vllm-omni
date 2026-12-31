@@ -1,0 +1,16 @@
+[
+  {
+    "response_id": "resp-duplex-4dd8d7bd5c0b44b0af81fcc890d43dc9-0-6609d133",
+    "status": "completed",
+    "audio_s": 4.16,
+    "text": " An astronaut named Alex landed on Mars in a small",
+    "wav": "response_1_completed.wav"
+  },
+  {
+    "response_id": "resp-duplex-4dd8d7bd5c0b44b0af81fcc890d43dc9-0-92ceef32",
+    "status": "completed",
+    "audio_s": 2.36,
+    "text": " Seven plus five equals twelve.",
+    "wav": "response_2_completed.wav"
+  }
+]

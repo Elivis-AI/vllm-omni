@@ -1,0 +1,16 @@
+[
+  {
+    "response_id": "resp-duplex-586d6cf16d934bd49f6d9b411c55a351-0-391ef967",
+    "status": "completed",
+    "audio_s": 3.8,
+    "text": " An astronaut named Commander Leo Vance landed on Mars",
+    "wav": "response_1_completed.wav"
+  },
+  {
+    "response_id": "resp-duplex-586d6cf16d934bd49f6d9b411c55a351-0-fe1d9761",
+    "status": "completed",
+    "audio_s": 3.4,
+    "text": " Seven plus five is twelve.",
+    "wav": "response_2_completed.wav"
+  }
+]

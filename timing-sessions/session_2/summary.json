@@ -1,0 +1,16 @@
+[
+  {
+    "response_id": "resp-duplex-94d90c21e6724a83b646b0c2889b7938-0-b1ff0be8",
+    "status": "completed",
+    "audio_s": 4.44,
+    "text": " On the rust-red plains of Mars, an astronaut named Leo",
+    "wav": "response_1_completed.wav"
+  },
+  {
+    "response_id": "resp-duplex-94d90c21e6724a83b646b0c2889b7938-0-7adf7e51",
+    "status": "completed",
+    "audio_s": 2.32,
+    "text": " Seven plus five equals twelve.",
+    "wav": "response_2_completed.wav"
+  }
+]
